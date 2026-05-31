@@ -12,8 +12,7 @@ Welcome to my Data Analyst Internship Portfolio. This repository serves as a mas
 
 🔗 Portfolio Website:
 
-(Add GitHub Pages Link Here After Deployment)
-
+https://rakshitha572.github.io/Rakshitha-Data-Analyst-Internship-Portfolio/
 ---
 
 # 🏢 Internship Details
